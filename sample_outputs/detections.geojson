@@ -1,0 +1,1252 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "det-0000-0001",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2702803,
+          13.0835053
+        ]
+      },
+      "properties": {
+        "detection_id": "det-0000-0001",
+        "frame_index": 0,
+        "timestamp": "2026-12-01T08:30:00+00:00",
+        "object_class": "person",
+        "confidence": 0.83,
+        "bbox": [
+          604.0,
+          432.0,
+          614.0,
+          444.0
+        ],
+        "damage_level": "none",
+        "damage_score": 0.0,
+        "ground_east_m": -45.519,
+        "ground_north_m": 89.094,
+        "detector_source": "lightweight-hsv-contour-fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "det-0000-0002",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2701614,
+          13.0836169
+        ]
+      },
+      "properties": {
+        "detection_id": "det-0000-0002",
+        "frame_index": 0,
+        "timestamp": "2026-12-01T08:30:00+00:00",
+        "object_class": "person",
+        "confidence": 0.83,
+        "bbox": [
+          538.0,
+          370.0,
+          548.0,
+          382.0
+        ],
+        "damage_level": "none",
+        "damage_score": 0.0,
+        "ground_east_m": -58.414,
+        "ground_north_m": 101.434,
+        "detector_source": "lightweight-hsv-contour-fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "det-0000-0003",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.270002,
+          13.0833449
+        ]
+      },
+      "properties": {
+        "detection_id": "det-0000-0003",
+        "frame_index": 0,
+        "timestamp": "2026-12-01T08:30:00+00:00",
+        "object_class": "vehicle",
+        "confidence": 0.831,
+        "bbox": [
+          444.0,
+          524.0,
+          470.0,
+          541.0
+        ],
+        "damage_level": "minor",
+        "damage_score": 0.25,
+        "ground_east_m": -75.701,
+        "ground_north_m": 71.342,
+        "detector_source": "lightweight-hsv-contour-fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "det-0000-0004",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2702134,
+          13.0834693
+        ]
+      },
+      "properties": {
+        "detection_id": "det-0000-0004",
+        "frame_index": 0,
+        "timestamp": "2026-12-01T08:30:00+00:00",
+        "object_class": "damaged_building",
+        "confidence": 0.833,
+        "bbox": [
+          546.0,
+          436.0,
+          600.0,
+          482.0
+        ],
+        "damage_level": "severe",
+        "damage_score": 0.8,
+        "ground_east_m": -52.766,
+        "ground_north_m": 85.106,
+        "detector_source": "lightweight-hsv-contour-fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "det-0000-0005",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.270069,
+          13.0835627
+        ]
+      },
+      "properties": {
+        "detection_id": "det-0000-0005",
+        "frame_index": 0,
+        "timestamp": "2026-12-01T08:30:00+00:00",
+        "object_class": "damaged_building",
+        "confidence": 0.833,
+        "bbox": [
+          466.0,
+          384.0,
+          520.0,
+          430.0
+        ],
+        "damage_level": "severe",
+        "damage_score": 0.8,
+        "ground_east_m": -68.434,
+        "ground_north_m": 95.44,
+        "detector_source": "lightweight-hsv-contour-fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "det-0000-0006",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2698834,
+          13.0836551
+        ]
+      },
+      "properties": {
+        "detection_id": "det-0000-0006",
+        "frame_index": 0,
+        "timestamp": "2026-12-01T08:30:00+00:00",
+        "object_class": "building",
+        "confidence": 0.832,
+        "bbox": [
+          366.0,
+          334.0,
+          416.0,
+          378.0
+        ],
+        "damage_level": "none",
+        "damage_score": 0.0,
+        "ground_east_m": -88.557,
+        "ground_north_m": 105.668,
+        "detector_source": "lightweight-hsv-contour-fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "det-0003-0007",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2702943,
+          13.0835397
+        ]
+      },
+      "properties": {
+        "detection_id": "det-0003-0007",
+        "frame_index": 3,
+        "timestamp": "2026-12-01T08:30:00.300000+00:00",
+        "object_class": "person",
+        "confidence": 0.83,
+        "bbox": [
+          420.0,
+          344.0,
+          430.0,
+          356.0
+        ],
+        "damage_level": "none",
+        "damage_score": 0.0,
+        "ground_east_m": -43.998,
+        "ground_north_m": 92.901,
+        "detector_source": "lightweight-hsv-contour-fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "det-0003-0008",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2701733,
+          13.0836469
+        ]
+      },
+      "properties": {
+        "detection_id": "det-0003-0008",
+        "frame_index": 3,
+        "timestamp": "2026-12-01T08:30:00.300000+00:00",
+        "object_class": "person",
+        "confidence": 0.83,
+        "bbox": [
+          352.0,
+          288.0,
+          362.0,
+          301.0
+        ],
+        "damage_level": "none",
+        "damage_score": 0.0,
+        "ground_east_m": -57.123,
+        "ground_north_m": 104.755,
+        "detector_source": "lightweight-hsv-contour-fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "det-0003-0009",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2700196,
+          13.083377
+        ]
+      },
+      "properties": {
+        "detection_id": "det-0003-0009",
+        "frame_index": 3,
+        "timestamp": "2026-12-01T08:30:00.300000+00:00",
+        "object_class": "vehicle",
+        "confidence": 0.83,
+        "bbox": [
+          264.0,
+          442.0,
+          290.0,
+          458.0
+        ],
+        "damage_level": "minor",
+        "damage_score": 0.25,
+        "ground_east_m": -73.793,
+        "ground_north_m": 74.9,
+        "detector_source": "lightweight-hsv-contour-fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "det-0003-0010",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2702302,
+          13.0835017
+        ]
+      },
+      "properties": {
+        "detection_id": "det-0003-0010",
+        "frame_index": 3,
+        "timestamp": "2026-12-01T08:30:00.300000+00:00",
+        "object_class": "damaged_building",
+        "confidence": 0.833,
+        "bbox": [
+          364.0,
+          350.0,
+          418.0,
+          396.0
+        ],
+        "damage_level": "severe",
+        "damage_score": 0.8,
+        "ground_east_m": -50.948,
+        "ground_north_m": 88.697,
+        "detector_source": "lightweight-hsv-contour-fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "det-0003-0011",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2700796,
+          13.0835924
+        ]
+      },
+      "properties": {
+        "detection_id": "det-0003-0011",
+        "frame_index": 3,
+        "timestamp": "2026-12-01T08:30:00.300000+00:00",
+        "object_class": "damaged_building",
+        "confidence": 0.833,
+        "bbox": [
+          280.0,
+          304.0,
+          334.0,
+          350.0
+        ],
+        "damage_level": "severe",
+        "damage_score": 0.8,
+        "ground_east_m": -67.285,
+        "ground_north_m": 98.725,
+        "detector_source": "lightweight-hsv-contour-fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "det-0003-0012",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2698942,
+          13.0836836
+        ]
+      },
+      "properties": {
+        "detection_id": "det-0003-0012",
+        "frame_index": 3,
+        "timestamp": "2026-12-01T08:30:00.300000+00:00",
+        "object_class": "building",
+        "confidence": 0.832,
+        "bbox": [
+          180.0,
+          260.0,
+          230.0,
+          304.0
+        ],
+        "damage_level": "none",
+        "damage_score": 0.0,
+        "ground_east_m": -87.383,
+        "ground_north_m": 108.821,
+        "detector_source": "lightweight-hsv-contour-fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "det-0006-0013",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2702905,
+          13.0835295
+        ]
+      },
+      "properties": {
+        "detection_id": "det-0006-0013",
+        "frame_index": 6,
+        "timestamp": "2026-12-01T08:30:00.600000+00:00",
+        "object_class": "person",
+        "confidence": 0.83,
+        "bbox": [
+          243.0,
+          278.0,
+          254.0,
+          290.0
+        ],
+        "damage_level": "none",
+        "damage_score": 0.0,
+        "ground_east_m": -44.408,
+        "ground_north_m": 91.765,
+        "detector_source": "lightweight-hsv-contour-fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "det-0006-0014",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2701729,
+          13.0836366
+        ]
+      },
+      "properties": {
+        "detection_id": "det-0006-0014",
+        "frame_index": 6,
+        "timestamp": "2026-12-01T08:30:00.600000+00:00",
+        "object_class": "person",
+        "confidence": 0.83,
+        "bbox": [
+          176.0,
+          227.0,
+          186.0,
+          240.0
+        ],
+        "damage_level": "none",
+        "damage_score": 0.0,
+        "ground_east_m": -57.166,
+        "ground_north_m": 103.62,
+        "detector_source": "lightweight-hsv-contour-fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "det-0006-0015",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2714566,
+          13.0835063
+        ]
+      },
+      "properties": {
+        "detection_id": "det-0006-0015",
+        "frame_index": 6,
+        "timestamp": "2026-12-01T08:30:00.600000+00:00",
+        "object_class": "person",
+        "confidence": 0.83,
+        "bbox": [
+          850.0,
+          224.0,
+          860.0,
+          236.0
+        ],
+        "damage_level": "none",
+        "damage_score": 0.0,
+        "ground_east_m": 82.051,
+        "ground_north_m": 89.2,
+        "detector_source": "lightweight-hsv-contour-fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "det-0006-0016",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2700158,
+          13.083367
+        ]
+      },
+      "properties": {
+        "detection_id": "det-0006-0016",
+        "frame_index": 6,
+        "timestamp": "2026-12-01T08:30:00.600000+00:00",
+        "object_class": "vehicle",
+        "confidence": 0.83,
+        "bbox": [
+          92.0,
+          382.0,
+          118.0,
+          398.0
+        ],
+        "damage_level": "minor",
+        "damage_score": 0.25,
+        "ground_east_m": -74.206,
+        "ground_north_m": 73.794,
+        "detector_source": "lightweight-hsv-contour-fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "det-0006-0017",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2712564,
+          13.0833443
+        ]
+      },
+      "properties": {
+        "detection_id": "det-0006-0017",
+        "frame_index": 6,
+        "timestamp": "2026-12-01T08:30:00.600000+00:00",
+        "object_class": "vehicle",
+        "confidence": 0.83,
+        "bbox": [
+          756.0,
+          318.0,
+          782.0,
+          334.0
+        ],
+        "damage_level": "minor",
+        "damage_score": 0.25,
+        "ground_east_m": 60.346,
+        "ground_north_m": 71.279,
+        "detector_source": "lightweight-hsv-contour-fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "det-0006-0018",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2702257,
+          13.0834941
+        ]
+      },
+      "properties": {
+        "detection_id": "det-0006-0018",
+        "frame_index": 6,
+        "timestamp": "2026-12-01T08:30:00.600000+00:00",
+        "object_class": "damaged_building",
+        "confidence": 0.833,
+        "bbox": [
+          188.0,
+          284.0,
+          242.0,
+          330.0
+        ],
+        "damage_level": "severe",
+        "damage_score": 0.8,
+        "ground_east_m": -51.435,
+        "ground_north_m": 87.857,
+        "detector_source": "lightweight-hsv-contour-fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "det-0006-0019",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2713668,
+          13.0834327
+        ]
+      },
+      "properties": {
+        "detection_id": "det-0006-0019",
+        "frame_index": 6,
+        "timestamp": "2026-12-01T08:30:00.600000+00:00",
+        "object_class": "damaged_building",
+        "confidence": 0.833,
+        "bbox": [
+          790.0,
+          250.0,
+          844.0,
+          296.0
+        ],
+        "damage_level": "severe",
+        "damage_score": 0.8,
+        "ground_east_m": 72.309,
+        "ground_north_m": 81.061,
+        "detector_source": "lightweight-hsv-contour-fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "det-0006-0020",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2700803,
+          13.0835841
+        ]
+      },
+      "properties": {
+        "detection_id": "det-0006-0020",
+        "frame_index": 6,
+        "timestamp": "2026-12-01T08:30:00.600000+00:00",
+        "object_class": "damaged_building",
+        "confidence": 0.833,
+        "bbox": [
+          106.0,
+          244.0,
+          160.0,
+          290.0
+        ],
+        "damage_level": "severe",
+        "damage_score": 0.8,
+        "ground_east_m": -67.209,
+        "ground_north_m": 97.807,
+        "detector_source": "lightweight-hsv-contour-fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "det-0006-0021",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.269896,
+          13.0836734
+        ]
+      },
+      "properties": {
+        "detection_id": "det-0006-0021",
+        "frame_index": 6,
+        "timestamp": "2026-12-01T08:30:00.600000+00:00",
+        "object_class": "building",
+        "confidence": 0.832,
+        "bbox": [
+          6.0,
+          208.0,
+          56.0,
+          252.0
+        ],
+        "damage_level": "none",
+        "damage_score": 0.0,
+        "ground_east_m": -87.197,
+        "ground_north_m": 107.684,
+        "detector_source": "lightweight-hsv-contour-fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "det-0009-0022",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2702913,
+          13.0835226
+        ]
+      },
+      "properties": {
+        "detection_id": "det-0009-0022",
+        "frame_index": 9,
+        "timestamp": "2026-12-01T08:30:00.900000+00:00",
+        "object_class": "person",
+        "confidence": 0.831,
+        "bbox": [
+          86.0,
+          228.0,
+          98.0,
+          240.0
+        ],
+        "damage_level": "none",
+        "damage_score": 0.0,
+        "ground_east_m": -44.322,
+        "ground_north_m": 91.004,
+        "detector_source": "lightweight-hsv-contour-fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "det-0009-0023",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2701755,
+          13.0836334
+        ]
+      },
+      "properties": {
+        "detection_id": "det-0009-0023",
+        "frame_index": 9,
+        "timestamp": "2026-12-01T08:30:00.900000+00:00",
+        "object_class": "person",
+        "confidence": 0.83,
+        "bbox": [
+          20.0,
+          180.0,
+          30.0,
+          192.0
+        ],
+        "damage_level": "none",
+        "damage_score": 0.0,
+        "ground_east_m": -56.876,
+        "ground_north_m": 103.258,
+        "detector_source": "lightweight-hsv-contour-fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "det-0009-0024",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.27146,
+          13.0834928
+        ]
+      },
+      "properties": {
+        "detection_id": "det-0009-0024",
+        "frame_index": 9,
+        "timestamp": "2026-12-01T08:30:00.900000+00:00",
+        "object_class": "person",
+        "confidence": 0.83,
+        "bbox": [
+          690.0,
+          150.0,
+          700.0,
+          162.0
+        ],
+        "damage_level": "none",
+        "damage_score": 0.0,
+        "ground_east_m": 82.418,
+        "ground_north_m": 87.706,
+        "detector_source": "lightweight-hsv-contour-fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "det-0009-0025",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2712563,
+          13.0833316
+        ]
+      },
+      "properties": {
+        "detection_id": "det-0009-0025",
+        "frame_index": 9,
+        "timestamp": "2026-12-01T08:30:00.900000+00:00",
+        "object_class": "vehicle",
+        "confidence": 0.83,
+        "bbox": [
+          596.0,
+          246.0,
+          622.0,
+          262.0
+        ],
+        "damage_level": "minor",
+        "damage_score": 0.25,
+        "ground_east_m": 60.325,
+        "ground_north_m": 69.872,
+        "detector_source": "lightweight-hsv-contour-fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "det-0009-0026",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2702291,
+          13.0834887
+        ]
+      },
+      "properties": {
+        "detection_id": "det-0009-0026",
+        "frame_index": 9,
+        "timestamp": "2026-12-01T08:30:00.900000+00:00",
+        "object_class": "damaged_building",
+        "confidence": 0.833,
+        "bbox": [
+          34.0,
+          234.0,
+          88.0,
+          280.0
+        ],
+        "damage_level": "severe",
+        "damage_score": 0.8,
+        "ground_east_m": -51.067,
+        "ground_north_m": 87.255,
+        "detector_source": "lightweight-hsv-contour-fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "det-0009-0027",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2713651,
+          13.0834219
+        ]
+      },
+      "properties": {
+        "detection_id": "det-0009-0027",
+        "frame_index": 9,
+        "timestamp": "2026-12-01T08:30:00.900000+00:00",
+        "object_class": "damaged_building",
+        "confidence": 0.833,
+        "bbox": [
+          628.0,
+          176.0,
+          682.0,
+          222.0
+        ],
+        "damage_level": "severe",
+        "damage_score": 0.8,
+        "ground_east_m": 72.128,
+        "ground_north_m": 79.863,
+        "detector_source": "lightweight-hsv-contour-fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "det-0012-0001",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2714501,
+          13.0835133
+        ]
+      },
+      "properties": {
+        "detection_id": "det-0012-0001",
+        "frame_index": 12,
+        "timestamp": "2026-12-01T08:30:01.200000+00:00",
+        "object_class": "person",
+        "confidence": 0.83,
+        "bbox": [
+          554.0,
+          86.0,
+          565.0,
+          98.0
+        ],
+        "damage_level": "none",
+        "damage_score": 0.0,
+        "ground_east_m": 81.35,
+        "ground_north_m": 89.976,
+        "detector_source": "lightweight-hsv-contour-fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "det-0012-0002",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2712477,
+          13.083352
+        ]
+      },
+      "properties": {
+        "detection_id": "det-0012-0002",
+        "frame_index": 12,
+        "timestamp": "2026-12-01T08:30:01.200000+00:00",
+        "object_class": "vehicle",
+        "confidence": 0.83,
+        "bbox": [
+          462.0,
+          182.0,
+          488.0,
+          198.0
+        ],
+        "damage_level": "minor",
+        "damage_score": 0.25,
+        "ground_east_m": 59.392,
+        "ground_north_m": 72.132,
+        "detector_source": "lightweight-hsv-contour-fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "det-0012-0003",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2713576,
+          13.0834422
+        ]
+      },
+      "properties": {
+        "detection_id": "det-0012-0003",
+        "frame_index": 12,
+        "timestamp": "2026-12-01T08:30:01.200000+00:00",
+        "object_class": "damaged_building",
+        "confidence": 0.833,
+        "bbox": [
+          494.0,
+          112.0,
+          548.0,
+          158.0
+        ],
+        "damage_level": "severe",
+        "damage_score": 0.8,
+        "ground_east_m": 71.31,
+        "ground_north_m": 82.113,
+        "detector_source": "lightweight-hsv-contour-fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "det-0015-0004",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2714482,
+          13.0834984
+        ]
+      },
+      "properties": {
+        "detection_id": "det-0015-0004",
+        "frame_index": 15,
+        "timestamp": "2026-12-01T08:30:01.500000+00:00",
+        "object_class": "person",
+        "confidence": 0.83,
+        "bbox": [
+          452.0,
+          26.0,
+          462.0,
+          38.0
+        ],
+        "damage_level": "none",
+        "damage_score": 0.0,
+        "ground_east_m": 81.136,
+        "ground_north_m": 88.332,
+        "detector_source": "lightweight-hsv-contour-fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "det-0015-0005",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2712464,
+          13.0833373
+        ]
+      },
+      "properties": {
+        "detection_id": "det-0015-0005",
+        "frame_index": 15,
+        "timestamp": "2026-12-01T08:30:01.500000+00:00",
+        "object_class": "vehicle",
+        "confidence": 0.83,
+        "bbox": [
+          360.0,
+          122.0,
+          386.0,
+          138.0
+        ],
+        "damage_level": "minor",
+        "damage_score": 0.25,
+        "ground_east_m": 59.258,
+        "ground_north_m": 70.505,
+        "detector_source": "lightweight-hsv-contour-fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "det-0015-0006",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2713566,
+          13.0834275
+        ]
+      },
+      "properties": {
+        "detection_id": "det-0015-0006",
+        "frame_index": 15,
+        "timestamp": "2026-12-01T08:30:01.500000+00:00",
+        "object_class": "damaged_building",
+        "confidence": 0.833,
+        "bbox": [
+          392.0,
+          52.0,
+          446.0,
+          98.0
+        ],
+        "damage_level": "severe",
+        "damage_score": 0.8,
+        "ground_east_m": 71.212,
+        "ground_north_m": 80.483,
+        "detector_source": "lightweight-hsv-contour-fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "det-0018-0007",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2712514,
+          13.0833346
+        ]
+      },
+      "properties": {
+        "detection_id": "det-0018-0007",
+        "frame_index": 18,
+        "timestamp": "2026-12-01T08:30:01.800000+00:00",
+        "object_class": "vehicle",
+        "confidence": 0.83,
+        "bbox": [
+          300.0,
+          56.0,
+          326.0,
+          72.0
+        ],
+        "damage_level": "minor",
+        "damage_score": 0.25,
+        "ground_east_m": 59.796,
+        "ground_north_m": 70.203,
+        "detector_source": "lightweight-hsv-contour-fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "det-0027-0001",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2711689,
+          13.0819007
+        ]
+      },
+      "properties": {
+        "detection_id": "det-0027-0001",
+        "frame_index": 27,
+        "timestamp": "2026-12-01T08:30:02.700000+00:00",
+        "object_class": "person",
+        "confidence": 0.83,
+        "bbox": [
+          426.0,
+          552.0,
+          436.0,
+          564.0
+        ],
+        "damage_level": "none",
+        "damage_score": 0.0,
+        "ground_east_m": 50.853,
+        "ground_north_m": -88.423,
+        "detector_source": "lightweight-hsv-contour-fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "det-0027-0002",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2709814,
+          13.0819888
+        ]
+      },
+      "properties": {
+        "detection_id": "det-0027-0002",
+        "frame_index": 27,
+        "timestamp": "2026-12-01T08:30:02.700000+00:00",
+        "object_class": "flooded_area",
+        "confidence": 0.832,
+        "bbox": [
+          286.0,
+          492.0,
+          364.0,
+          550.0
+        ],
+        "damage_level": "moderate",
+        "damage_score": 0.55,
+        "ground_east_m": 30.512,
+        "ground_north_m": -78.686,
+        "detector_source": "lightweight-hsv-contour-fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "det-0030-0003",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2711671,
+          13.0819077
+        ]
+      },
+      "properties": {
+        "detection_id": "det-0030-0003",
+        "frame_index": 30,
+        "timestamp": "2026-12-01T08:30:03+00:00",
+        "object_class": "person",
+        "confidence": 0.83,
+        "bbox": [
+          518.0,
+          452.0,
+          528.0,
+          464.0
+        ],
+        "damage_level": "none",
+        "damage_score": 0.0,
+        "ground_east_m": 50.654,
+        "ground_north_m": -87.652,
+        "detector_source": "lightweight-hsv-contour-fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "det-0030-0004",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2711086,
+          13.0818374
+        ]
+      },
+      "properties": {
+        "detection_id": "det-0030-0004",
+        "frame_index": 30,
+        "timestamp": "2026-12-01T08:30:03+00:00",
+        "object_class": "damaged_building",
+        "confidence": 0.833,
+        "bbox": [
+          468.0,
+          478.0,
+          522.0,
+          524.0
+        ],
+        "damage_level": "severe",
+        "damage_score": 0.8,
+        "ground_east_m": 44.315,
+        "ground_north_m": -95.428,
+        "detector_source": "lightweight-hsv-contour-fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "det-0030-0005",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2703679,
+          13.0827593
+        ]
+      },
+      "properties": {
+        "detection_id": "det-0030-0005",
+        "frame_index": 30,
+        "timestamp": "2026-12-01T08:30:03+00:00",
+        "object_class": "blocked_road",
+        "confidence": 0.832,
+        "bbox": [
+          56.0,
+          42.0,
+          102.0,
+          64.0
+        ],
+        "damage_level": "severe",
+        "damage_score": 0.8,
+        "ground_east_m": -36.011,
+        "ground_north_m": 6.563,
+        "detector_source": "lightweight-hsv-contour-fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "det-0030-0006",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2709843,
+          13.0820012
+        ]
+      },
+      "properties": {
+        "detection_id": "det-0030-0006",
+        "frame_index": 30,
+        "timestamp": "2026-12-01T08:30:03+00:00",
+        "object_class": "flooded_area",
+        "confidence": 0.832,
+        "bbox": [
+          380.0,
+          386.0,
+          458.0,
+          444.0
+        ],
+        "damage_level": "moderate",
+        "damage_score": 0.55,
+        "ground_east_m": 30.831,
+        "ground_north_m": -77.309,
+        "detector_source": "lightweight-hsv-contour-fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "det-0033-0007",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2711485,
+          13.0819018
+        ]
+      },
+      "properties": {
+        "detection_id": "det-0033-0007",
+        "frame_index": 33,
+        "timestamp": "2026-12-01T08:30:03.300000+00:00",
+        "object_class": "person",
+        "confidence": 0.83,
+        "bbox": [
+          648.0,
+          358.0,
+          658.0,
+          370.0
+        ],
+        "damage_level": "none",
+        "damage_score": 0.0,
+        "ground_east_m": 48.635,
+        "ground_north_m": -88.303,
+        "detector_source": "lightweight-hsv-contour-fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "det-0033-0008",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2710924,
+          13.0818278
+        ]
+      },
+      "properties": {
+        "detection_id": "det-0033-0008",
+        "frame_index": 33,
+        "timestamp": "2026-12-01T08:30:03.300000+00:00",
+        "object_class": "damaged_building",
+        "confidence": 0.833,
+        "bbox": [
+          598.0,
+          384.0,
+          652.0,
+          430.0
+        ],
+        "damage_level": "severe",
+        "damage_score": 0.8,
+        "ground_east_m": 42.555,
+        "ground_north_m": -96.492,
+        "detector_source": "lightweight-hsv-contour-fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "det-0033-0009",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2709632,
+          13.0819913
+        ]
+      },
+      "properties": {
+        "detection_id": "det-0033-0009",
+        "frame_index": 33,
+        "timestamp": "2026-12-01T08:30:03.300000+00:00",
+        "object_class": "flooded_area",
+        "confidence": 0.832,
+        "bbox": [
+          510.0,
+          290.0,
+          588.0,
+          348.0
+        ],
+        "damage_level": "moderate",
+        "damage_score": 0.55,
+        "ground_east_m": 28.545,
+        "ground_north_m": -78.401,
+        "detector_source": "lightweight-hsv-contour-fallback"
+      }
+    }
+  ]
+}

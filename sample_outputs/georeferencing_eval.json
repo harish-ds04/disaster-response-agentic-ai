@@ -1,0 +1,277 @@
+{
+  "evaluated_on_synthetic_gt": true,
+  "total_ground_truth": 43,
+  "total_matched": 43,
+  "unmatched_gt": 0,
+  "mean_error_m": 1.629,
+  "median_error_m": 1.347,
+  "max_error_m": 4.025,
+  "rmse_m": 1.853,
+  "target_threshold_m": 10.0,
+  "passed": true,
+  "assumptions": [
+    "Evaluated exclusively on synthetic ground-truth targets (not a labelled real disaster dataset).",
+    "Assumes locally flat ground terrain at elevation 0 m relative to mission datum.",
+    "Assumes calibrated pinhole camera intrinsics and small GNSS/attitude sensor noise."
+  ],
+  "per_object_errors": [
+    {
+      "detection_id": "det-0000-0001",
+      "gt_id": "GT_PERSON_2",
+      "object_class": "person",
+      "error_m": 2.972
+    },
+    {
+      "detection_id": "det-0000-0002",
+      "gt_id": "GT_PERSON_1",
+      "object_class": "person",
+      "error_m": 2.62
+    },
+    {
+      "detection_id": "det-0000-0003",
+      "gt_id": "GT_VEH_1",
+      "object_class": "vehicle",
+      "error_m": 2.765
+    },
+    {
+      "detection_id": "det-0000-0004",
+      "gt_id": "GT_BLDG_2",
+      "object_class": "damaged_building",
+      "error_m": 3.007
+    },
+    {
+      "detection_id": "det-0000-0005",
+      "gt_id": "GT_BLDG_1",
+      "object_class": "damaged_building",
+      "error_m": 2.61
+    },
+    {
+      "detection_id": "det-0000-0006",
+      "gt_id": "GT_BLDG_3",
+      "object_class": "building",
+      "error_m": 2.412
+    },
+    {
+      "detection_id": "det-0003-0007",
+      "gt_id": "GT_PERSON_2",
+      "object_class": "person",
+      "error_m": 1.347
+    },
+    {
+      "detection_id": "det-0003-0008",
+      "gt_id": "GT_PERSON_1",
+      "object_class": "person",
+      "error_m": 1.155
+    },
+    {
+      "detection_id": "det-0003-0009",
+      "gt_id": "GT_VEH_1",
+      "object_class": "vehicle",
+      "error_m": 1.51
+    },
+    {
+      "detection_id": "det-0003-0010",
+      "gt_id": "GT_BLDG_2",
+      "object_class": "damaged_building",
+      "error_m": 1.267
+    },
+    {
+      "detection_id": "det-0003-0011",
+      "gt_id": "GT_BLDG_1",
+      "object_class": "damaged_building",
+      "error_m": 1.021
+    },
+    {
+      "detection_id": "det-0003-0012",
+      "gt_id": "GT_BLDG_3",
+      "object_class": "building",
+      "error_m": 1.029
+    },
+    {
+      "detection_id": "det-0006-0013",
+      "gt_id": "GT_PERSON_2",
+      "object_class": "person",
+      "error_m": 0.633
+    },
+    {
+      "detection_id": "det-0006-0014",
+      "gt_id": "GT_PERSON_1",
+      "object_class": "person",
+      "error_m": 0.917
+    },
+    {
+      "detection_id": "det-0006-0015",
+      "gt_id": "GT_PERSON_3",
+      "object_class": "person",
+      "error_m": 0.805
+    },
+    {
+      "detection_id": "det-0006-0016",
+      "gt_id": "GT_VEH_1",
+      "object_class": "vehicle",
+      "error_m": 0.824
+    },
+    {
+      "detection_id": "det-0006-0017",
+      "gt_id": "GT_VEH_2",
+      "object_class": "vehicle",
+      "error_m": 0.8
+    },
+    {
+      "detection_id": "det-0006-0018",
+      "gt_id": "GT_BLDG_2",
+      "object_class": "damaged_building",
+      "error_m": 0.583
+    },
+    {
+      "detection_id": "det-0006-0019",
+      "gt_id": "GT_BLDG_4",
+      "object_class": "damaged_building",
+      "error_m": 0.994
+    },
+    {
+      "detection_id": "det-0006-0020",
+      "gt_id": "GT_BLDG_1",
+      "object_class": "damaged_building",
+      "error_m": 0.811
+    },
+    {
+      "detection_id": "det-0006-0021",
+      "gt_id": "GT_BLDG_3",
+      "object_class": "building",
+      "error_m": 0.858
+    },
+    {
+      "detection_id": "det-0009-0022",
+      "gt_id": "GT_PERSON_2",
+      "object_class": "person",
+      "error_m": 1.208
+    },
+    {
+      "detection_id": "det-0009-0023",
+      "gt_id": "GT_PERSON_1",
+      "object_class": "person",
+      "error_m": 1.35
+    },
+    {
+      "detection_id": "det-0009-0024",
+      "gt_id": "GT_PERSON_3",
+      "object_class": "person",
+      "error_m": 2.344
+    },
+    {
+      "detection_id": "det-0009-0025",
+      "gt_id": "GT_VEH_2",
+      "object_class": "vehicle",
+      "error_m": 2.164
+    },
+    {
+      "detection_id": "det-0009-0026",
+      "gt_id": "GT_BLDG_2",
+      "object_class": "damaged_building",
+      "error_m": 1.194
+    },
+    {
+      "detection_id": "det-0009-0027",
+      "gt_id": "GT_BLDG_4",
+      "object_class": "damaged_building",
+      "error_m": 2.154
+    },
+    {
+      "detection_id": "det-0012-0001",
+      "gt_id": "GT_PERSON_3",
+      "object_class": "person",
+      "error_m": 0.648
+    },
+    {
+      "detection_id": "det-0012-0002",
+      "gt_id": "GT_VEH_2",
+      "object_class": "vehicle",
+      "error_m": 0.627
+    },
+    {
+      "detection_id": "det-0012-0003",
+      "gt_id": "GT_BLDG_4",
+      "object_class": "damaged_building",
+      "error_m": 0.698
+    },
+    {
+      "detection_id": "det-0015-0004",
+      "gt_id": "GT_PERSON_3",
+      "object_class": "person",
+      "error_m": 1.885
+    },
+    {
+      "detection_id": "det-0015-0005",
+      "gt_id": "GT_VEH_2",
+      "object_class": "vehicle",
+      "error_m": 1.679
+    },
+    {
+      "detection_id": "det-0015-0006",
+      "gt_id": "GT_BLDG_4",
+      "object_class": "damaged_building",
+      "error_m": 1.718
+    },
+    {
+      "detection_id": "det-0018-0007",
+      "gt_id": "GT_VEH_2",
+      "object_class": "vehicle",
+      "error_m": 1.819
+    },
+    {
+      "detection_id": "det-0027-0001",
+      "gt_id": "GT_PERSON_4",
+      "object_class": "person",
+      "error_m": 2.885
+    },
+    {
+      "detection_id": "det-0027-0002",
+      "gt_id": "GT_FLOOD_1",
+      "object_class": "flooded_area",
+      "error_m": 2.605
+    },
+    {
+      "detection_id": "det-0030-0003",
+      "gt_id": "GT_PERSON_4",
+      "object_class": "person",
+      "error_m": 2.676
+    },
+    {
+      "detection_id": "det-0030-0004",
+      "gt_id": "GT_BLDG_5",
+      "object_class": "damaged_building",
+      "error_m": 2.382
+    },
+    {
+      "detection_id": "det-0030-0005",
+      "gt_id": "GT_ROAD_1",
+      "object_class": "blocked_road",
+      "error_m": 4.025
+    },
+    {
+      "detection_id": "det-0030-0006",
+      "gt_id": "GT_FLOOD_1",
+      "object_class": "flooded_area",
+      "error_m": 2.912
+    },
+    {
+      "detection_id": "det-0033-0007",
+      "gt_id": "GT_PERSON_4",
+      "object_class": "person",
+      "error_m": 0.707
+    },
+    {
+      "detection_id": "det-0033-0008",
+      "gt_id": "GT_BLDG_5",
+      "object_class": "damaged_building",
+      "error_m": 0.745
+    },
+    {
+      "detection_id": "det-0033-0009",
+      "gt_id": "GT_FLOOD_1",
+      "object_class": "flooded_area",
+      "error_m": 0.679
+    }
+  ]
+}
