@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Agentic Disaster Assessment &amp; Emergency Response</title>
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+    crossorigin=""
+  />
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <div>
+        <h1>Agentic AI Disaster Assessment &amp; Emergency Response</h1>
+        <p class="subtitle">
+          UAV video detection, pinhole georeferencing, hazard-aware routing, and explainable multi-agent planning
+        </p>
+      </div>
+      <div class="header-badges" aria-label="System mode indicators">
+        <span id="backend-badge" class="badge badge-neutral">Checking backend...</span>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <section class="card controls-card" aria-labelledby="controls-heading">
+      <h2 id="controls-heading">Mission Control &amp; Ingestion</h2>
+
+      <div class="controls-grid">
+        <div class="control-block">
+          <h3>1. Quick End-to-End Synthetic Demo</h3>
+          <p class="help-text">
+            Generates synthetic UAV frames, GNSS/IMU telemetry, road graph, critical facilities, and ground truth.
+          </p>
+          <button type="button" id="run-demo-btn" class="btn btn-primary">
+            Run Synthetic Mission Pipeline
+          </button>
+        </div>
+
+        <form id="upload-form" class="control-block" aria-labelledby="upload-heading">
+          <h3 id="upload-heading">2. Upload Custom UAV Video &amp; GIS Metadata</h3>
+          <div class="form-row">
+            <label for="video-input">UAV Video (.mp4, .avi, .mov, .mkv)</label>
+            <input id="video-input" name="video" type="file" accept=".mp4,.avi,.mov,.mkv" required />
+          </div>
+          <div class="form-row">
+            <label for="metadata-input">Mission Telemetry &amp; GIS Bundle (.json)</label>
+            <input id="metadata-input" name="metadata" type="file" accept=".json,application/json" required />
+          </div>
+          <button type="submit" id="upload-btn" class="btn btn-secondary">
+            Assess Uploaded Mission
+          </button>
+        </form>
+      </div>
+
+      <div
+        id="status-banner"
+        class="status-banner"
+        role="status"
+        aria-live="polite"
+        aria-atomic="true"
+      >
+        Ready. Select "Run Synthetic Mission Pipeline" to execute all 7 capabilities.
+      </div>
+    </section>
+
+    <section class="metrics-strip" aria-label="Mission Summary Metrics">
+      <article class="metric-card">
+        <h3>Frames Processed</h3>
+        <p id="metric-frames" class="metric-value">--</p>
+      </article>
+      <article class="metric-card">
+        <h3>Georeferenced Detections</h3>
+        <p id="metric-detections" class="metric-value">--</p>
+      </article>
+      <article class="metric-card">
+        <h3>Mean Geo Error (Target &le; 10 m)</h3>
+        <p id="metric-geo-error" class="metric-value">--</p>
+      </article>
+      <article class="metric-card">
+        <h3>Dispatch Recommendations</h3>
+        <p id="metric-recs" class="metric-value">--</p>
+      </article>
+    </section>
+
+    <section class="workspace-grid">
+      <div class="card map-card" aria-labelledby="map-heading">
+        <div class="card-header-row">
+          <h2 id="map-heading">Tactical Situation Map (Detections, Roads, Routes &amp; Deployments)</h2>
+          <div class="layer-toggles" role="group" aria-label="Map layer visibility toggles">
+            <label class="checkbox-label">
+              <input type="checkbox" id="toggle-detections" checked />
+              Detections
+            </label>
+            <label class="checkbox-label">
+              <input type="checkbox" id="toggle-roads" checked />
+              Roads &amp; Hazards
+            </label>
+            <label class="checkbox-label">
+              <input type="checkbox" id="toggle-routes" checked />
+              Dispatch Routes
+            </label>
+          </div>
+        </div>
+
+        <div
+          id="map"
+          class="map-canvas"
+          role="region"
+          tabindex="0"
+          aria-label="Interactive disaster map showing detections, damaged zones, road conditions, facilities, and recommended response routes"
+        ></div>
+
+        <div class="legend" aria-label="Color-blind safe map symbol legend">
+          <span class="legend-item"><span class="sym sym-person" aria-hidden="true">&#9679;</span> Person</span>
+          <span class="legend-item"><span class="sym sym-vehicle" aria-hidden="true">&#9632;</span> Vehicle</span>
+          <span class="legend-item"><span class="sym sym-damage" aria-hidden="true">&#9650;</span> Damaged Building</span>
+          <span class="legend-item"><span class="sym sym-blocked" aria-hidden="true">&#10006;</span> Blocked Road</span>
+          <span class="legend-item"><span class="sym sym-flood" aria-hidden="true">&#9670;</span> Flooded Area</span>
+          <span class="legend-item"><span class="sym sym-facility" aria-hidden="true">&#10010;</span> Critical Facility</span>
+          <span class="legend-item"><span class="sym sym-route" aria-hidden="true">&#9473;&#9473;</span> Accessible Dispatch Route</span>
+        </div>
+      </div>
+
+      <aside class="card eval-card" aria-labelledby="eval-heading">
+        <h2 id="eval-heading">Georeferencing Evaluation (Synthetic GT)</h2>
+        <div id="eval-content" class="eval-content">
+          <p class="help-text">Run a mission to inspect positional error statistics against the 10 m target.</p>
+        </div>
+
+        <hr class="divider" />
+
+        <h3>Exported Outputs</h3>
+        <ul id="artifacts-list" class="artifacts-list">
+          <li class="help-text">Artifacts will appear here after pipeline execution.</li>
+        </ul>
+
+        <div id="video-preview-wrap" class="video-preview-wrap hidden">
+          <h3>Annotated UAV Output Video</h3>
+          <video id="annotated-video" controls preload="metadata" aria-label="Annotated UAV detection video">
+            Your browser cannot play this video inline; use the download link above.
+          </video>
+        </div>
+      </aside>
+    </section>
+
+    <section class="card" aria-labelledby="recs-heading">
+      <h2 id="recs-heading">Explainable Resource Deployment Recommendations</h2>
+      <p id="exec-summary" class="help-text">Awaiting assessment run.</p>
+      <div class="table-wrap">
+        <table class="data-table" aria-describedby="recs-heading">
+          <thead>
+            <tr>
+              <th scope="col">Priority</th>
+              <th scope="col">Resource</th>
+              <th scope="col">Target Sector</th>
+              <th scope="col">Accessible Route</th>
+              <th scope="col">ETA</th>
+              <th scope="col">Explanation (Why)</th>
+            </tr>
+          </thead>
+          <tbody id="recommendations-tbody">
+            <tr>
+              <td colspan="6" class="empty-cell">No recommendations generated yet.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="agents-heading">
+      <h2 id="agents-heading">Cooperating AI Agent Chain</h2>
+      <div id="agents-grid" class="agents-grid">
+        <p class="help-text">Agent reasoning reports will populate after running the pipeline.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>
+      Honesty Notice: Prototype uses synthetic disaster ground truth and a calibrated pinhole flat-terrain model.
+      Do not use uncalibrated outputs for life-safety operations without field verification.
+    </p>
+  </footer>
+
+  <script
+    src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+    integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+    crossorigin=""
+  ></script>
+  <script src="/static/app.js"></script>
+</body>
+</html>
