@@ -87,4 +87,4 @@ exclude_dirs = ["tests", ".venv"]
 skips = []
 
 [tool.vercel]
-entrypoint = "src.disaster_response.api:app"
+entrypoint = "disaster_response.api:app"
